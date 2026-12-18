@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact | König Sprachschule (Wireframe)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<script>document.documentElement.classList.remove('no-js');</script>
+</head>
+<body>
+
+<!-- ============ Header ============ -->
+<header>
+  <div class="container header-inner">
+    <a class="logo" href="index.html">König <span>Sprachschule</span></a>
+    <button class="menu-toggle" aria-label="Open menu">☰</button>
+    <nav>
+      <ul>
+        <li><a href="index.html#home">Home</a></li>
+        <li class="has-dropdown"><a href="index.html#courses">Courses</a>
+        <ul class="dropdown">
+          <li><a href="course.html?level=a1">A1 · Beginner</a></li>
+          <li><a href="course.html?level=a2">A2 · Elementary</a></li>
+          <li><a href="course.html?level=b1">B1 · Intermediate</a></li>
+          <li><a href="course.html?level=b2">B2 · Upper Intermediate</a></li>
+          <li class="divider"><a href="course.html?level=intensive">Intensive Course</a></li>
+          <li><a href="course.html?level=individual">Individual Lessons</a></li>
+          <li><a href="course.html?level=corporate">Corporate Training</a></li>
+          <li><a href="course.html?level=french">French for Beginners</a></li>
+          <li><a href="course.html?level=exam-prep">Exam Preparation</a></li>
+        </ul>
+      </li>
+        <li><a href="index.html#exams">ÖSD Exams</a></li>
+        <li><a href="index.html#germany">Path to Germany</a></li>
+        <li><a href="index.html#about">About Us</a></li>
+        <li><a href="contact.html" class="active">Contact</a></li>
+        <li><a class="btn primary-btn" href="index.html#contact"><button>Enrol Now</button></a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<!-- ============ Contact Hero ============ -->
+<section class="Contact-Hero">
+  <div class="container">
+    <span class="eyebrow">Contact us</span>
+    <h1>Let's talk about your German journey</h1>
+    <p>Visit us, call, or message us on WhatsApp. We reply to every enquiry.</p>
+  </div>
+
+  <div class="contact-split container">
+      <div class="ph light" data-animate="fade-right">[ Photo: König Sprachschule ]</div>
+      <div data-animate="fade-left">
+        <span class="eyebrow">Get in touch</span>
+        <h2>Visit or contact König Sprachschule</h2>
+        <form class="contact-list">
+          <input type="email" placeholder="Email">
+          <input type="tel" placeholder="Number">
+          <textarea placeholder="Question" rows="4"></textarea>
+        </form>
+        <div class="btn-row"><a class="btn primary-btn" href="index.html#contact"> <button>Book a Free Trial Class</button></a><a class="btn outline-btn" href="tel:+233247874476"><button>Call Now</button></a></div>
+      </div>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div><div class="logo" style="color:#fff">König <span>Sprachschule</span></div><p style="margin-top:12px">Bridging Cultures One Language At A Time.</p></div>
+      <div><h4>Explore</h4><ul><li><a href="index.html#courses">Courses</a></li><li><a href="index.html#exams">ÖSD Exams</a></li><li><a href="index.html#germany">Path to Germany</a></li></ul></div>
+      <div><h4>Company</h4><ul><li><a href="index.html#about">About Us</a></li><li><a href="contact.html">Contact</a></li><li><a href="index.html#contact">Enrol</a></li></ul></div>
+      <div><h4>Visit us</h4><ul><li>38 Eric Abang Amewuda St, Adringanor, Accra</li><li>Mon to Sat 10am to 5pm</li><li>Sun 11am to 6pm</li><li>0247874476 · 0302516405</li></ul></div>
+    </div>
+    <div class="bottom-bar"><span>© König Sprachschule. Design wireframe by Palette.</span><span><a href="#">Facebook</a> · <a href="#">Instagram</a> · <a href="#">TikTok</a> · <a href="#">LinkedIn</a></span></div>
+  </div>
+</footer>
+<a class="wa-float" href="index.html#contact" aria-label="Chat on WhatsApp">WA</a>
+
+<script>
+/* ============ Mobile menu ============ */
+const toggle=document.querySelector('.menu-toggle'),nav=document.querySelector('nav');
+toggle.addEventListener('click',()=>nav.classList.toggle('open'));
+/* ============ Scroll reveal ============ */
+const io=new IntersectionObserver(es=>es.forEach(e=>{
+  if(e.isIntersecting){e.target.style.setProperty('--delay',e.target.dataset.delay||0);e.target.classList.add('in-view')}
+  else e.target.classList.remove('in-view');
+}),{threshold:.15});
+document.querySelectorAll('[data-animate]').forEach(el=>io.observe(el));
+</script>
+</body>
+</html>

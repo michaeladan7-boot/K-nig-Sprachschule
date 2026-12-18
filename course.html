@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Course | König Sprachschule (Wireframe)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<script>document.documentElement.classList.remove('no-js');</script>
+</head>
+<body>
+
+<!-- ============ Header ============ -->
+<header>
+  <div class="container header-inner">
+    <a class="logo" href="index.html">König <span>Sprachschule</span></a>
+    <button class="menu-toggle" aria-label="Open menu">☰</button>
+    <nav>
+      <ul>
+        <li><a href="index.html#home">Home</a></li>
+        <li class="has-dropdown"><a href="index.html#courses" class="active">Courses</a>
+        <ul class="dropdown">
+          <li><a href="course.html?level=a1">A1 · Beginner</a></li>
+          <li><a href="course.html?level=a2">A2 · Elementary</a></li>
+          <li><a href="course.html?level=b1">B1 · Intermediate</a></li>
+          <li><a href="course.html?level=b2">B2 · Upper Intermediate</a></li>
+          <li class="divider"><a href="course.html?level=intensive">Intensive Course</a></li>
+          <li><a href="course.html?level=individual">Individual Lessons</a></li>
+          <li><a href="course.html?level=corporate">Corporate Training</a></li>
+          <li><a href="course.html?level=french">French for Beginners</a></li>
+          <li><a href="course.html?level=exam-prep">Exam Preparation</a></li>
+        </ul>
+      </li>
+        <li><a href="index.html#exams">ÖSD Exams</a></li>
+        <li><a href="index.html#germany">Path to Germany</a></li>
+        <li><a href="index.html#about">About Us</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a class="btn primary-btn" href="index.html#contact"><button>Enrol Now</button></a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<!-- ============ Course Hero ============ -->
+<section class="Course-Hero">
+  <div class="container">
+    <span class="eyebrow">Our courses</span>
+    <h1 id="heroTitle">Courses We Offer</h1>
+    <p id="heroSummary"></p>
+    <div class="level-tabs" id="tabs"></div>
+  </div>
+</section>
+
+<!-- ============ Course Detail (one template, filled per course) ============ -->
+<section class="Course-Detail" id="detail">
+  <div class="container">
+    <div class="top">
+      <div class="big-level" id="bigLevel">
+        <div class="lvl" id="lvl"></div>
+        <div><h3 id="lvlName"></h3><p id="lvlFor"></p></div>
+      </div>
+      <div>
+        <span class="eyebrow">Exam</span>
+        <h2 id="examTitle">What exams are offered</h2>
+        <p id="examText"></p>
+        <div class="exam-box"><strong id="examName"></strong><p>Book through our official ÖSD exam centre.</p>
+          <div class="btn-row"><a class="btn" href="index.html#exams"><button>Book Exam</button></a></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section style="padding-top:0">
+  <div class="container">
+    <div class="facts">
+      <span class="eyebrow">Key facts</span>
+      <h2>Course at a glance</h2>
+      <div class="facts-grid" id="facts"></div>
+      <div class="btn-row"><a class="btn primary-btn" href="index.html#contact"><button id="enrolBtn">Enrol Now</button></a><a class="btn outline-btn" href="index.html#contact"><button>Book a Free Trial Class</button></a></div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="container">
+    <span class="eyebrow">Learning outcomes</span>
+    <h2>What you will learn</h2>
+    <div class="learn-grid" id="learn"></div>
+  </div>
+</section>
+
+<section class="cream">
+  <div class="container faq">
+    <span class="eyebrow">Questions</span>
+    <h2>Good to know</h2>
+    <div id="faq"></div>
+  </div>
+</section>
+
+<section>
+  <div class="container">
+    <div class="course-link">
+      <div><h2 id="ctaTitle">Ready to start?</h2><p>Reserve your seat or ask a question on WhatsApp.</p></div>
+      <a class="btn" href="index.html#contact"><button style="background:#000">Enrol Now</button></a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ Footer ============ -->
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div><div class="logo" style="color:#fff">König <span>Sprachschule</span></div><p style="margin-top:12px">Bridging Cultures One Language At A Time.</p></div>
+      <div><h4>Explore</h4><ul><li><a href="index.html#courses">Courses</a></li><li><a href="index.html#exams">ÖSD Exams</a></li><li><a href="index.html#germany">Path to Germany</a></li></ul></div>
+      <div><h4>Company</h4><ul><li><a href="index.html#about">About Us</a></li><li><a href="contact.html">Contact</a></li><li><a href="index.html#contact">Enrol</a></li></ul></div>
+      <div><h4>Visit us</h4><ul><li>38 Eric Abang Amewuda St, Adringanor, Accra</li><li>Mon to Sat 10am to 5pm</li><li>Sun 11am to 6pm</li><li>0247874476 · 0302516405</li></ul></div>
+    </div>
+    <div class="bottom-bar"><span>© König Sprachschule. Design wireframe by Palette.</span><span><a href="#">Facebook</a> · <a href="#">Instagram</a> · <a href="#">TikTok</a> · <a href="#">LinkedIn</a></span></div>
+  </div>
+</footer>
+<a class="wa-float" href="index.html#contact" aria-label="Chat on WhatsApp">WA</a>
+
+<script>
+/* ============ Course data (one template, many courses) ============ */
+const TBC='To be confirmed';
+const common={schedule:TBC,start:TBC,price:TBC,size:'10 to 20 learners',format:'In person or online'};
+const courses={
+  a1:{code:'A1',name:'Beginner',summary:'Start from zero and learn to introduce yourself and handle simple everyday situations.',who:'For complete beginners with no German.',exam:'ÖSD Zertifikat A1',examText:'After this course you can sit the A1 exam, the first official proof of your German.',duration:TBC,
+    learn:['Greet people and introduce yourself','Count, tell the time and give dates','Order food and shop','Ask for and give directions','Talk about family, home and hobbies','Read and write short simple texts'],
+    faq:[['Do I need any German to join?','No. A1 starts from the very beginning.'],['Is there a level test?','Yes. New learners can take a free trial class and level test.'],['Can I study online?','Yes. Classes run in person at our Accra centre and online.']]},
+  a2:{code:'A2',name:'Elementary',summary:'Build on the basics to talk about your routine, your past and your plans.',who:'For learners who have completed A1.',exam:'ÖSD Zertifikat A2',examText:'After this course you can sit the A2 exam, often needed for family reunion and some training routes.',duration:TBC,
+    learn:['Describe your daily routine','Talk about the past and future','Make appointments and phone calls','Write short emails and messages','Travel and use public transport','Understand simple announcements'],
+    faq:[['Can I join A2 without doing A1 here?','Yes, after a short level test.'],['Do you teach grammar?','Yes, in small steps with lots of speaking practice.'],['Is the exam included?','Exam fees are separate. See the ÖSD Exams page.']]},
+  b1:{code:'B1',name:'Intermediate',summary:'Handle work, study and daily life on your own and express opinions with confidence.',who:'For learners who have completed A2.',exam:'ÖSD Zertifikat B1',examText:'B1 is the level most often required for Ausbildung and many work routes to Germany.',duration:TBC,
+    learn:['Take part in everyday conversations','Express opinions and give reasons','Write formal and informal letters','Understand news and short articles','Handle problems when travelling or at work','Prepare for the B1 speaking and writing exams'],
+    faq:[['Is B1 enough for Ausbildung?','Many programmes ask for B1. Check each employer. We can advise you.'],['Are there practice exams?','Yes, mock exams are part of the course.'],['How long does it take?','The school will confirm duration and schedule.']]},
+  b2:{code:'B2',name:'Upper Intermediate',summary:'Discuss complex topics and prepare for university studies and skilled work.',who:'For learners who have completed B1.',exam:'ÖSD Zertifikat B2',examText:'B2 is often needed for university entry and many professional jobs.',duration:TBC,
+    learn:['Follow complex texts and discussions','Argue clearly and respond to others','Write reports and detailed emails','Understand lectures and presentations','Use more advanced grammar naturally','Prepare for the B2 exam in all four skills'],
+    faq:[['Can B2 help with university?','It meets many language requirements. Confirm each university\'s rules.'],['Are classes smaller at this level?','The school will confirm class sizes.'],['Can I study online?','Yes, online and in person options are available.']]},
+  intensive:{code:'+',name:'Intensive Course',summary:'Move through levels faster with more hours every week.',who:'For learners with a deadline for exams, visas or training.',exam:'ÖSD exam for your level',examText:'Plan your exam date early so your course finishes just before it.',duration:TBC,
+    learn:['More speaking and listening practice','Faster grammar progress','Regular mock tests','Personal feedback from teachers','Exam strategies','A clear study plan'],
+    faq:[['Which levels are intensive?','The school offers intensive options from A1 to B1 or B2. Confirm current levels.'],['How many hours per week?','To be confirmed by the school.'],['Can I work while studying?','Check the schedule before enrolling.']]},
+  individual:{code:'1:1',name:'Individual Lessons',summary:'Private lessons shaped around your goals, level and timetable.',who:'For busy learners or those with specific goals.',exam:'Optional: any ÖSD exam',examText:'We can prepare you for the exact exam you need, at your own pace.',duration:'Flexible',
+    learn:['A plan built around your goals','Extra speaking time with your teacher','Focus on your weak points','Flexible times','Interview or exam practice','Progress checks'],
+    faq:[['Can I choose the topics?','Yes. We build the lessons around what you need.'],['Online or in person?','Both options are available.'],['How do I start?','Book a free trial class and level test.']]},
+  corporate:{code:'Biz',name:'Corporate Training',summary:'German courses for teams, companies and organisations.',who:'For employers sending staff to Germany or working with German partners.',exam:'Optional: ÖSD exams for staff',examText:'We can arrange exams for your team at our centre.',duration:'Tailored',
+    learn:['Business German for your industry','Customer and phone communication','Emails and reports','Meetings and presentations','Cultural know-how','Progress reports for managers'],
+    faq:[['Can you teach at our office?','Ask us. The school will confirm what is possible.'],['How is the price set?','Based on group size, hours and goals.'],['Can you assess staff levels first?','Yes, through a level test.']]},
+  french:{code:'FR',name:'French for Beginners (A1)',summary:'Learn the basics of French in a friendly small class.',who:'For complete beginners in French.',exam:'Not offered here',examText:'Exam options for French are to be confirmed by the school.',duration:TBC,
+    learn:['Greetings and introductions','Numbers, dates and time','Food, shopping and travel','Simple conversations','Basic reading and writing','Pronunciation'],
+    faq:[['Do I need French already?','No. This course is for beginners.'],['Is it online?','The school will confirm formats.'],['How big are classes?','Small groups.']]},
+  'exam-prep':{code:'Prep',name:'Exam Preparation',summary:'Get ready for your ÖSD exam with practice papers and teacher feedback.',who:'For learners booked for an ÖSD exam.',exam:'ÖSD A1 to C2',examText:'Prepare for all four parts: reading, listening, writing and speaking.',duration:TBC,
+    learn:['Know the exam format','Timed practice papers','Speaking practice with feedback','Writing corrections','Listening tips','Calm and confident exam day'],
+    faq:[['When should I start?','At least a few weeks before your exam date.'],['Can I take the exam here?','Yes. We are an official ÖSD exam centre.'],['Is a mock exam included?','Yes, practice papers are included.']]}
+};
+const order=['a1','a2','b1','b2','intensive','individual','corporate','french','exam-prep'];
+const tabLabel={a1:'A1',a2:'A2',b1:'B1',b2:'B2',intensive:'Intensive',individual:'Individual',corporate:'Corporate',french:'French A1','exam-prep':'Exam Prep'};
+
+/* ============ Render the same template for any course ============ */
+const $=id=>document.getElementById(id);
+function render(key){
+  const c=courses[key]||courses.a1; key=courses[key]?key:'a1';
+  $('heroTitle').textContent=c.code.length<=3&&/^[AB]\d$/.test(c.code)?`German ${c.code}: ${c.name}`:c.name;
+  $('heroSummary').textContent=c.summary;
+  $('lvl').textContent=c.code; $('lvlName').textContent=c.name; $('lvlFor').textContent=c.who;
+  $('examName').textContent=c.exam; $('examText').textContent=c.examText;
+  const facts=[['Duration',c.duration],['Schedule',common.schedule],['Format',common.format],['Class size',common.size],['Next start date',common.start],['Price',common.price]];
+  $('facts').innerHTML=facts.map(f=>`<div class="fact"><small>${f[0]}</small><strong>${f[1]}</strong></div>`).join('');
+  $('learn').innerHTML=c.learn.map((t,i)=>`<div class="learn-item"><span class="dot">${i+1}</span><span>${t}</span></div>`).join('');
+  $('faq').innerHTML=c.faq.map(q=>`<details><summary>${q[0]}</summary><p>${q[1]}</p></details>`).join('');
+  $('enrolBtn').textContent=`Enrol in ${c.code==='+'?'Intensive':c.name.split(' (')[0]}`;
+  $('ctaTitle').textContent=`Ready to start ${c.name.split(' (')[0]}?`;
+  document.title=`${c.name} | König Sprachschule (Wireframe)`;
+  document.querySelectorAll('#tabs button').forEach(b=>b.classList.toggle('active',b.dataset.key===key));
+}
+$('tabs').innerHTML=order.map(k=>`<button data-key="${k}">${tabLabel[k]}</button>`).join('');
+$('tabs').addEventListener('click',e=>{
+  const b=e.target.closest('button'); if(!b) return;
+  const k=b.dataset.key; render(k);
+  history.replaceState(null,'','course.html?level='+k);
+  $('detail').scrollIntoView({behavior:'smooth'});
+});
+render(new URLSearchParams(location.search).get('level'));
+
+/* ============ Mobile menu ============ */
+const toggle=document.querySelector('.menu-toggle'),nav=document.querySelector('nav');
+toggle.addEventListener('click',()=>nav.classList.toggle('open'));
+</script>
+</body>
+</html>
